@@ -1,0 +1,36 @@
+/* estilos con selectores de etiqueta */
+body{
+    font-size: 20px;
+}
+p {
+
+    color:blue;
+    background-color: red;
+}
+h1 {
+    text-decoration: underline;
+    text-transform: uppercase;
+    text-align: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 50px;
+    color:red;
+    background-color:blue;
+}
+
+/*selector de ID*/
+#titulo2 {
+    text-transform: capitalize;
+    color: white;
+    background-color: blue;
+}
+.negritas{
+    font-weight: bold;
+    font-style: italic;
+}
+
+.importante{
+    text-align: justify;
+    font-size: 12px;
+    color: red;
+    background-color: yellow;
+}
